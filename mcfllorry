@@ -1,0 +1,12 @@
+class emloyee:
+    def __init__(self):
+        print("emloyee of mcdonlal os beeing made")
+    def __del__(self):
+        print("I HAVE BEEN CALL TO FHIER THIS EMPLOEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE")
+def create_obj():
+        print("loading...  ")
+        obj=emloyee()
+        print("okie my job is done good bye *drop cash")
+print("HELLO WE ARE CALLING umm OBJ( FUNCTION TO MAIN OFFIES)")
+obj=create_obj()
+print("*closing mcdonlales")
